@@ -21,3 +21,9 @@
 [Приёмка](docs/acceptance.md)
 
 [Материалы ОМ1](materials/om1.pdf) и [материалы ОМ2](materials/om2.pdf)
+
+## ОМ4
+
+[Результаты приёмки прототипа](docs/acceptance-review.md)
+
+[Бриф для нового продакта](docs/brief.md)
